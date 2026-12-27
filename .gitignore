@@ -1,2 +1,7 @@
 
 odoo/
+
+odoo/
+odoo.conf
+__pycache__/
+*.pyc
